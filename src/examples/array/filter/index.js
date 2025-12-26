@@ -12,6 +12,7 @@ Array.prototype.newFilter = function(callback) {
 }
 
 async function main() {
+  console.log("creating filter method")
   try {
     const { data } = await swapi.search('a')
 
